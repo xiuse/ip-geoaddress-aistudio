@@ -70,7 +70,7 @@ export function TopBar({
           aria-label="GitHub"
           onClick={() =>
             window.open(
-              "https://github.com/xiuse/ip-geoaddress-generator",
+              "https://github.com/xiuse/ip-geoaddress-aistudio",
               "_blank"
             )
           }
