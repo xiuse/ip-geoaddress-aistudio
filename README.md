@@ -14,7 +14,7 @@
 
 ## 访问地址
 
-[[https://ip-geoaddress-generator.pages.dev/](https://addresss.ai.studio/)](https://addresss.ai.studio/)
+[https://addresss.ai.studio/](https://addresss.ai.studio/)
 
 ## 主要功能
 
